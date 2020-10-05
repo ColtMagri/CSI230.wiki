@@ -1,0 +1,1 @@
+Created the git repo and created [hello.sh](https://github.com/ColtMagri/CSI230/blob/main/hello.sh) to it
