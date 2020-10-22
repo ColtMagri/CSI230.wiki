@@ -7,5 +7,7 @@
 
 ## Notes:
 * For some reason, while loop is only reading one line from file. Don't know why may be from standard input
+* * Possibly fixed this issue. Seems to be looping properly now.
 * Can use -s to secure the read command when inputting email password
+* * turns out this is a requirement for the project, impliment asap
 * Awk can cut the addresses into usernames
